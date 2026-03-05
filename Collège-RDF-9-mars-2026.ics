@@ -1,0 +1,724 @@
+BEGIN:VCALENDAR
+PRODID:-//Microsoft Corporation//Outlook 16.0 MIMEDIR//EN
+VERSION:2.0
+METHOD:PUBLISH
+X-MS-OLK-FORCEINSPECTOROPEN:TRUE
+BEGIN:VTIMEZONE
+TZID:Romance Standard Time
+BEGIN:STANDARD
+DTSTART:16011028T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:16010325T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+CLASS:PUBLIC
+CREATED:20260305T144250Z
+DESCRIPTION:Destinataires : Collège Recherche\, Développement & Formation
+	\nBonjour à tous\,\nIl y a peu\, vous avez exprimé votre souhait de fair
+	e partie du collège de la FdEF « Recherche\, Développement & Formation 
+	»\, en tant que collège principal ou secondaire.\nA la suite du doodle q
+	ue nous avons partagé\, deux créneaux sont ressortis\, chacun avec des p
+	articipants différents. Afin de permettre au plus grand nombre de prendre
+	 part aux échanges\, nous avons décidé de planifier deux réunions. Cel
+	a nous permettra de structurer au mieux ce collège et de définir ensembl
+	e ses objectifs\, ses missions et son mode de fonctionnement\, en prenant 
+	en compte vos attentes.\nVous recevrez donc deux invitations distinctes :\
+	n*	le 9 mars de 14h à 15h30\,\n*	le 11 mars de 10h30 à 12h.\n \nNous res
+	tons à votre disposition si besoin.\nBien cordialement\,\nChloé Couturet
+	\n \n_____________________________________________________________________
+	___________\nRéunion Microsoft Teams \nRejoindre : https://teams.microsof
+	t.com/meet/35474184020470?p=fI8gQswA434eN9CXkA <https://teams.microsoft.co
+	m/meet/35474184020470?p=fI8gQswA434eN9CXkA>  \nNuméro de réunion : 354 7
+	41 840 204 70 \nCode secret : CG6MK3a6 \n________________________________\
+	n\nBesoin d'aide ? <https://aka.ms/JoinTeamsMeeting?omkt=fr-FR>  | Référ
+	ence système <https://teams.microsoft.com/l/meetup-join/19%3ameeting_YzAy
+	NTg3NDctNzY3Mi00OWMyLWE4NzQtMWFhNmJiYTMxNzJi%40thread.v2/0?context=%7b%22T
+	id%22%3a%2225c070e0-d99a-422b-977a-95332ed230fe%22%2c%22Oid%22%3a%22390105
+	3d-b8fa-448d-8f00-ed2c376109c0%22%7d>  \nParticiper par téléphone \n+33 
+	1 78 95 59 92\,\,435439662# <tel:+33178955992\,\,435439662>  France\, All 
+	locations \nTrouver un numéro local <https://dialin.teams.microsoft.com/8
+	02ad6e6-38c1-46a6-8621-d282f60f5d73?id=435439662>  \nNuméro de conférenc
+	e téléphonique : 435 439 662# \nPour les organisateurs : Options de réu
+	nion <https://teams.microsoft.com/meetingOptions/?organizerId=3901053d-b8f
+	a-448d-8f00-ed2c376109c0&tenantId=25c070e0-d99a-422b-977a-95332ed230fe&thr
+	eadId=19_meeting_YzAyNTg3NDctNzY3Mi00OWMyLWE4NzQtMWFhNmJiYTMxNzJi@thread.v
+	2&messageId=0&language=fr-FR>  | Réinitialiser le code PIN d'appel <https
+	://dialin.teams.microsoft.com/usp/pstnconferencing>  \n___________________
+	_____________________________________________________________\n \n
+DTEND;TZID="Romance Standard Time":20260309T153000
+DTSTAMP:20260305T144250Z
+DTSTART;TZID="Romance Standard Time":20260309T140000
+LAST-MODIFIED:20260305T144250Z
+LOCATION:Réunion Microsoft Teams
+PRIORITY:5
+SEQUENCE:0
+SUMMARY;LANGUAGE=fr:FdEF - Collège Recherche\, Développement & Formation 
+	- Lundi 9 mars 2026
+TRANSP:OPAQUE
+UID:040000008200E00074C5B7101A82E008000000004ADEEBA2F2ABDC01000000000000000
+	0100000008438F6B68AE5234891FD45294AEEC773
+X-ALT-DESC;FMTTYPE=text/html:<html xmlns:v="urn:schemas-microsoft-com:vml" 
+	xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-mic
+	rosoft-com:office:word" xmlns:m="http://schemas.microsoft.com/office/2004/
+	12/omml" xmlns="http://www.w3.org/TR/REC-html40"><head><meta name=ProgId c
+	ontent=Word.Document><meta name=Generator content="Microsoft Word 15"><met
+	a name=Originator content="Microsoft Word 15"><link rel=File-List href="ci
+	d:filelist.xml@01DCACB6.A717C350"><link rel=Edit-Time-Data href="cid:editd
+	ata.mso"><!--[if !mso]><style>v\\:* {behavior:url(#default#VML)\;}\no\\:* 
+	{behavior:url(#default#VML)\;}\nw\\:* {behavior:url(#default#VML)\;}\n.sha
+	pe {behavior:url(#default#VML)\;}\n</style><![endif]--><!--[if gte mso 9]>
+	<xml>\n<o:OfficeDocumentSettings>\n<o:AllowPNG/>\n</o:OfficeDocumentSettin
+	gs>\n</xml><![endif]--><!--[if gte mso 9]><xml>\n<w:WordDocument>\n<w:Zoom
+	>90</w:Zoom>\n<w:SpellingState>Clean</w:SpellingState>\n<w:GrammarState>Cl
+	ean</w:GrammarState>\n<w:DocumentKind>DocumentEmail</w:DocumentKind>\n<w:T
+	rackMoves>false</w:TrackMoves>\n<w:TrackFormatting/>\n<w:HyphenationZone>2
+	1</w:HyphenationZone>\n<w:EnvelopeVis/>\n<w:ValidateAgainstSchemas/>\n<w:S
+	aveIfXMLInvalid>false</w:SaveIfXMLInvalid>\n<w:IgnoreMixedContent>false</w
+	:IgnoreMixedContent>\n<w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlac
+	eholderText>\n<w:DoNotPromoteQF/>\n<w:LidThemeOther>FR</w:LidThemeOther>\n
+	<w:LidThemeAsian>X-NONE</w:LidThemeAsian>\n<w:LidThemeComplexScript>X-NONE
+	</w:LidThemeComplexScript>\n<w:Compatibility>\n<w:DoNotExpandShiftReturn/>
+	\n<w:BreakWrappedTables/>\n<w:SplitPgBreakAndParaMark/>\n<w:EnableOpenType
+	Kerning/>\n</w:Compatibility>\n<m:mathPr>\n<m:mathFont m:val="Cambria Math
+	"/>\n<m:brkBin m:val="before"/>\n<m:brkBinSub m:val="&#45\;-"/>\n<m:smallF
+	rac m:val="off"/>\n<m:dispDef/>\n<m:lMargin m:val="0"/>\n<m:rMargin m:val=
+	"0"/>\n<m:defJc m:val="centerGroup"/>\n<m:wrapIndent m:val="1440"/>\n<m:in
+	tLim m:val="subSup"/>\n<m:naryLim m:val="undOvr"/>\n</m:mathPr></w:WordDoc
+	ument>\n</xml><![endif]--><!--[if gte mso 9]><xml>\n<w:LatentStyles DefLoc
+	kedState="false" DefUnhideWhenUsed="false" DefSemiHidden="false" DefQForma
+	t="false" DefPriority="99" LatentStyleCount="376">\n<w:LsdException Locked
+	="false" Priority="0" QFormat="true" Name="Normal"/>\n<w:LsdException Lock
+	ed="false" Priority="9" QFormat="true" Name="heading 1"/>\n<w:LsdException
+	 Locked="false" Priority="9" SemiHidden="true" UnhideWhenUsed="true" QForm
+	at="true" Name="heading 2"/>\n<w:LsdException Locked="false" Priority="9" 
+	SemiHidden="true" UnhideWhenUsed="true" QFormat="true" Name="heading 3"/>\
+	n<w:LsdException Locked="false" Priority="9" SemiHidden="true" UnhideWhenU
+	sed="true" QFormat="true" Name="heading 4"/>\n<w:LsdException Locked="fals
+	e" Priority="9" SemiHidden="true" UnhideWhenUsed="true" QFormat="true" Nam
+	e="heading 5"/>\n<w:LsdException Locked="false" Priority="9" SemiHidden="t
+	rue" UnhideWhenUsed="true" QFormat="true" Name="heading 6"/>\n<w:LsdExcept
+	ion Locked="false" Priority="9" SemiHidden="true" UnhideWhenUsed="true" QF
+	ormat="true" Name="heading 7"/>\n<w:LsdException Locked="false" Priority="
+	9" SemiHidden="true" UnhideWhenUsed="true" QFormat="true" Name="heading 8"
+	/>\n<w:LsdException Locked="false" Priority="9" SemiHidden="true" UnhideWh
+	enUsed="true" QFormat="true" Name="heading 9"/>\n<w:LsdException Locked="f
+	alse" SemiHidden="true" UnhideWhenUsed="true" Name="index 1"/>\n<w:LsdExce
+	ption Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="index 2
+	"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true
+	" Name="index 3"/>\n<w:LsdException Locked="false" SemiHidden="true" Unhid
+	eWhenUsed="true" Name="index 4"/>\n<w:LsdException Locked="false" SemiHidd
+	en="true" UnhideWhenUsed="true" Name="index 5"/>\n<w:LsdException Locked="
+	false" SemiHidden="true" UnhideWhenUsed="true" Name="index 6"/>\n<w:LsdExc
+	eption Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="index 
+	7"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="tru
+	e" Name="index 8"/>\n<w:LsdException Locked="false" SemiHidden="true" Unhi
+	deWhenUsed="true" Name="index 9"/>\n<w:LsdException Locked="false" Priorit
+	y="39" SemiHidden="true" UnhideWhenUsed="true" Name="toc 1"/>\n<w:LsdExcep
+	tion Locked="false" Priority="39" SemiHidden="true" UnhideWhenUsed="true" 
+	Name="toc 2"/>\n<w:LsdException Locked="false" Priority="39" SemiHidden="t
+	rue" UnhideWhenUsed="true" Name="toc 3"/>\n<w:LsdException Locked="false" 
+	Priority="39" SemiHidden="true" UnhideWhenUsed="true" Name="toc 4"/>\n<w:L
+	sdException Locked="false" Priority="39" SemiHidden="true" UnhideWhenUsed=
+	"true" Name="toc 5"/>\n<w:LsdException Locked="false" Priority="39" SemiHi
+	dden="true" UnhideWhenUsed="true" Name="toc 6"/>\n<w:LsdException Locked="
+	false" Priority="39" SemiHidden="true" UnhideWhenUsed="true" Name="toc 7"/
+	>\n<w:LsdException Locked="false" Priority="39" SemiHidden="true" UnhideWh
+	enUsed="true" Name="toc 8"/>\n<w:LsdException Locked="false" Priority="39"
+	 SemiHidden="true" UnhideWhenUsed="true" Name="toc 9"/>\n<w:LsdException L
+	ocked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Normal Indent"
+	/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+	 Name="footnote text"/>\n<w:LsdException Locked="false" SemiHidden="true" 
+	UnhideWhenUsed="true" Name="annotation text"/>\n<w:LsdException Locked="fa
+	lse" SemiHidden="true" UnhideWhenUsed="true" Name="header"/>\n<w:LsdExcept
+	ion Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="footer"/>
+	\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" N
+	ame="index heading"/>\n<w:LsdException Locked="false" Priority="35" SemiHi
+	dden="true" UnhideWhenUsed="true" QFormat="true" Name="caption"/>\n<w:LsdE
+	xception Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="tabl
+	e of figures"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWh
+	enUsed="true" Name="envelope address"/>\n<w:LsdException Locked="false" Se
+	miHidden="true" UnhideWhenUsed="true" Name="envelope return"/>\n<w:LsdExce
+	ption Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="footnot
+	e reference"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhe
+	nUsed="true" Name="annotation reference"/>\n<w:LsdException Locked="false"
+	 SemiHidden="true" UnhideWhenUsed="true" Name="line number"/>\n<w:LsdExcep
+	tion Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="page num
+	ber"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="t
+	rue" Name="endnote reference"/>\n<w:LsdException Locked="false" SemiHidden
+	="true" UnhideWhenUsed="true" Name="endnote text"/>\n<w:LsdException Locke
+	d="false" SemiHidden="true" UnhideWhenUsed="true" Name="table of authoriti
+	es"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="tr
+	ue" Name="macro"/>\n<w:LsdException Locked="false" SemiHidden="true" Unhid
+	eWhenUsed="true" Name="toa heading"/>\n<w:LsdException Locked="false" Semi
+	Hidden="true" UnhideWhenUsed="true" Name="List"/>\n<w:LsdException Locked=
+	"false" SemiHidden="true" UnhideWhenUsed="true" Name="List Bullet"/>\n<w:L
+	sdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="L
+	ist Number"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhen
+	Used="true" Name="List 2"/>\n<w:LsdException Locked="false" SemiHidden="tr
+	ue" UnhideWhenUsed="true" Name="List 3"/>\n<w:LsdException Locked="false" 
+	SemiHidden="true" UnhideWhenUsed="true" Name="List 4"/>\n<w:LsdException L
+	ocked="false" SemiHidden="true" UnhideWhenUsed="true" Name="List 5"/>\n<w:
+	LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="
+	List Bullet 2"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideW
+	henUsed="true" Name="List Bullet 3"/>\n<w:LsdException Locked="false" Semi
+	Hidden="true" UnhideWhenUsed="true" Name="List Bullet 4"/>\n<w:LsdExceptio
+	n Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="List Bullet
+	 5"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="tr
+	ue" Name="List Number 2"/>\n<w:LsdException Locked="false" SemiHidden="tru
+	e" UnhideWhenUsed="true" Name="List Number 3"/>\n<w:LsdException Locked="f
+	alse" SemiHidden="true" UnhideWhenUsed="true" Name="List Number 4"/>\n<w:L
+	sdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="L
+	ist Number 5"/>\n<w:LsdException Locked="false" Priority="10" QFormat="tru
+	e" Name="Title"/>\n<w:LsdException Locked="false" SemiHidden="true" Unhide
+	WhenUsed="true" Name="Closing"/>\n<w:LsdException Locked="false" SemiHidde
+	n="true" UnhideWhenUsed="true" Name="Signature"/>\n<w:LsdException Locked=
+	"false" Priority="1" SemiHidden="true" UnhideWhenUsed="true" Name="Default
+	 Paragraph Font"/>\n<w:LsdException Locked="false" SemiHidden="true" Unhid
+	eWhenUsed="true" Name="Body Text"/>\n<w:LsdException Locked="false" SemiHi
+	dden="true" UnhideWhenUsed="true" Name="Body Text Indent"/>\n<w:LsdExcepti
+	on Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="List Conti
+	nue"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="t
+	rue" Name="List Continue 2"/>\n<w:LsdException Locked="false" SemiHidden="
+	true" UnhideWhenUsed="true" Name="List Continue 3"/>\n<w:LsdException Lock
+	ed="false" SemiHidden="true" UnhideWhenUsed="true" Name="List Continue 4"/
+	>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" 
+	Name="List Continue 5"/>\n<w:LsdException Locked="false" SemiHidden="true"
+	 UnhideWhenUsed="true" Name="Message Header"/>\n<w:LsdException Locked="fa
+	lse" Priority="11" QFormat="true" Name="Subtitle"/>\n<w:LsdException Locke
+	d="false" SemiHidden="true" UnhideWhenUsed="true" Name="Salutation"/>\n<w:
+	LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="
+	Date"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="
+	true" Name="Body Text First Indent"/>\n<w:LsdException Locked="false" Semi
+	Hidden="true" UnhideWhenUsed="true" Name="Body Text First Indent 2"/>\n<w:
+	LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="
+	Note Heading"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWh
+	enUsed="true" Name="Body Text 2"/>\n<w:LsdException Locked="false" SemiHid
+	den="true" UnhideWhenUsed="true" Name="Body Text 3"/>\n<w:LsdException Loc
+	ked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Body Text Indent
+	 2"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="tr
+	ue" Name="Body Text Indent 3"/>\n<w:LsdException Locked="false" SemiHidden
+	="true" UnhideWhenUsed="true" Name="Block Text"/>\n<w:LsdException Locked=
+	"false" SemiHidden="true" UnhideWhenUsed="true" Name="Hyperlink"/>\n<w:Lsd
+	Exception Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Fol
+	lowedHyperlink"/>\n<w:LsdException Locked="false" Priority="22" QFormat="t
+	rue" Name="Strong"/>\n<w:LsdException Locked="false" Priority="20" QFormat
+	="true" Name="Emphasis"/>\n<w:LsdException Locked="false" SemiHidden="true
+	" UnhideWhenUsed="true" Name="Document Map"/>\n<w:LsdException Locked="fal
+	se" SemiHidden="true" UnhideWhenUsed="true" Name="Plain Text"/>\n<w:LsdExc
+	eption Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="E-mail
+	 Signature"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhen
+	Used="true" Name="HTML Top of Form"/>\n<w:LsdException Locked="false" Semi
+	Hidden="true" UnhideWhenUsed="true" Name="HTML Bottom of Form"/>\n<w:LsdEx
+	ception Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Norma
+	l (Web)"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUse
+	d="true" Name="HTML Acronym"/>\n<w:LsdException Locked="false" SemiHidden=
+	"true" UnhideWhenUsed="true" Name="HTML Address"/>\n<w:LsdException Locked
+	="false" SemiHidden="true" UnhideWhenUsed="true" Name="HTML Cite"/>\n<w:Ls
+	dException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="HT
+	ML Code"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUse
+	d="true" Name="HTML Definition"/>\n<w:LsdException Locked="false" SemiHidd
+	en="true" UnhideWhenUsed="true" Name="HTML Keyboard"/>\n<w:LsdException Lo
+	cked="false" SemiHidden="true" UnhideWhenUsed="true" Name="HTML Preformatt
+	ed"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="tr
+	ue" Name="HTML Sample"/>\n<w:LsdException Locked="false" SemiHidden="true"
+	 UnhideWhenUsed="true" Name="HTML Typewriter"/>\n<w:LsdException Locked="f
+	alse" SemiHidden="true" UnhideWhenUsed="true" Name="HTML Variable"/>\n<w:L
+	sdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="N
+	ormal Table"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhe
+	nUsed="true" Name="annotation subject"/>\n<w:LsdException Locked="false" S
+	emiHidden="true" UnhideWhenUsed="true" Name="No List"/>\n<w:LsdException L
+	ocked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Outline List 1
+	"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true
+	" Name="Outline List 2"/>\n<w:LsdException Locked="false" SemiHidden="true
+	" UnhideWhenUsed="true" Name="Outline List 3"/>\n<w:LsdException Locked="f
+	alse" SemiHidden="true" UnhideWhenUsed="true" Name="Table Simple 1"/>\n<w:
+	LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="
+	Table Simple 2"/>\n<w:LsdException Locked="false" SemiHidden="true" Unhide
+	WhenUsed="true" Name="Table Simple 3"/>\n<w:LsdException Locked="false" Se
+	miHidden="true" UnhideWhenUsed="true" Name="Table Classic 1"/>\n<w:LsdExce
+	ption Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table C
+	lassic 2"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUs
+	ed="true" Name="Table Classic 3"/>\n<w:LsdException Locked="false" SemiHid
+	den="true" UnhideWhenUsed="true" Name="Table Classic 4"/>\n<w:LsdException
+	 Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table Colorf
+	ul 1"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="
+	true" Name="Table Colorful 2"/>\n<w:LsdException Locked="false" SemiHidden
+	="true" UnhideWhenUsed="true" Name="Table Colorful 3"/>\n<w:LsdException L
+	ocked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table Columns 
+	1"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="tru
+	e" Name="Table Columns 2"/>\n<w:LsdException Locked="false" SemiHidden="tr
+	ue" UnhideWhenUsed="true" Name="Table Columns 3"/>\n<w:LsdException Locked
+	="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table Columns 4"/>\
+	n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Na
+	me="Table Columns 5"/>\n<w:LsdException Locked="false" SemiHidden="true" U
+	nhideWhenUsed="true" Name="Table Grid 1"/>\n<w:LsdException Locked="false"
+	 SemiHidden="true" UnhideWhenUsed="true" Name="Table Grid 2"/>\n<w:LsdExce
+	ption Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table G
+	rid 3"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed=
+	"true" Name="Table Grid 4"/>\n<w:LsdException Locked="false" SemiHidden="t
+	rue" UnhideWhenUsed="true" Name="Table Grid 5"/>\n<w:LsdException Locked="
+	false" SemiHidden="true" UnhideWhenUsed="true" Name="Table Grid 6"/>\n<w:L
+	sdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="T
+	able Grid 7"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhe
+	nUsed="true" Name="Table Grid 8"/>\n<w:LsdException Locked="false" SemiHid
+	den="true" UnhideWhenUsed="true" Name="Table List 1"/>\n<w:LsdException Lo
+	cked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table List 2"/>
+	\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" N
+	ame="Table List 3"/>\n<w:LsdException Locked="false" SemiHidden="true" Unh
+	ideWhenUsed="true" Name="Table List 4"/>\n<w:LsdException Locked="false" S
+	emiHidden="true" UnhideWhenUsed="true" Name="Table List 5"/>\n<w:LsdExcept
+	ion Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table Lis
+	t 6"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="t
+	rue" Name="Table List 7"/>\n<w:LsdException Locked="false" SemiHidden="tru
+	e" UnhideWhenUsed="true" Name="Table List 8"/>\n<w:LsdException Locked="fa
+	lse" SemiHidden="true" UnhideWhenUsed="true" Name="Table 3D effects 1"/>\n
+	<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Nam
+	e="Table 3D effects 2"/>\n<w:LsdException Locked="false" SemiHidden="true"
+	 UnhideWhenUsed="true" Name="Table 3D effects 3"/>\n<w:LsdException Locked
+	="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table Contemporary"
+	/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+	 Name="Table Elegant"/>\n<w:LsdException Locked="false" SemiHidden="true" 
+	UnhideWhenUsed="true" Name="Table Professional"/>\n<w:LsdException Locked=
+	"false" SemiHidden="true" UnhideWhenUsed="true" Name="Table Subtle 1"/>\n<
+	w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name
+	="Table Subtle 2"/>\n<w:LsdException Locked="false" SemiHidden="true" Unhi
+	deWhenUsed="true" Name="Table Web 1"/>\n<w:LsdException Locked="false" Sem
+	iHidden="true" UnhideWhenUsed="true" Name="Table Web 2"/>\n<w:LsdException
+	 Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Table Web 3"
+	/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+	 Name="Balloon Text"/>\n<w:LsdException Locked="false" Priority="39" Name=
+	"Table Grid"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhe
+	nUsed="true" Name="Table Theme"/>\n<w:LsdException Locked="false" SemiHidd
+	en="true" Name="Placeholder Text"/>\n<w:LsdException Locked="false" Priori
+	ty="1" QFormat="true" Name="No Spacing"/>\n<w:LsdException Locked="false" 
+	Priority="60" Name="Light Shading"/>\n<w:LsdException Locked="false" Prior
+	ity="61" Name="Light List"/>\n<w:LsdException Locked="false" Priority="62"
+	 Name="Light Grid"/>\n<w:LsdException Locked="false" Priority="63" Name="M
+	edium Shading 1"/>\n<w:LsdException Locked="false" Priority="64" Name="Med
+	ium Shading 2"/>\n<w:LsdException Locked="false" Priority="65" Name="Mediu
+	m List 1"/>\n<w:LsdException Locked="false" Priority="66" Name="Medium Lis
+	t 2"/>\n<w:LsdException Locked="false" Priority="67" Name="Medium Grid 1"/
+	>\n<w:LsdException Locked="false" Priority="68" Name="Medium Grid 2"/>\n<w
+	:LsdException Locked="false" Priority="69" Name="Medium Grid 3"/>\n<w:LsdE
+	xception Locked="false" Priority="70" Name="Dark List"/>\n<w:LsdException 
+	Locked="false" Priority="71" Name="Colorful Shading"/>\n<w:LsdException Lo
+	cked="false" Priority="72" Name="Colorful List"/>\n<w:LsdException Locked=
+	"false" Priority="73" Name="Colorful Grid"/>\n<w:LsdException Locked="fals
+	e" Priority="60" Name="Light Shading Accent 1"/>\n<w:LsdException Locked="
+	false" Priority="61" Name="Light List Accent 1"/>\n<w:LsdException Locked=
+	"false" Priority="62" Name="Light Grid Accent 1"/>\n<w:LsdException Locked
+	="false" Priority="63" Name="Medium Shading 1 Accent 1"/>\n<w:LsdException
+	 Locked="false" Priority="64" Name="Medium Shading 2 Accent 1"/>\n<w:LsdEx
+	ception Locked="false" Priority="65" Name="Medium List 1 Accent 1"/>\n<w:L
+	sdException Locked="false" SemiHidden="true" Name="Revision"/>\n<w:LsdExce
+	ption Locked="false" Priority="34" QFormat="true" Name="List Paragraph"/>\
+	n<w:LsdException Locked="false" Priority="29" QFormat="true" Name="Quote"/
+	>\n<w:LsdException Locked="false" Priority="30" QFormat="true" Name="Inten
+	se Quote"/>\n<w:LsdException Locked="false" Priority="66" Name="Medium Lis
+	t 2 Accent 1"/>\n<w:LsdException Locked="false" Priority="67" Name="Medium
+	 Grid 1 Accent 1"/>\n<w:LsdException Locked="false" Priority="68" Name="Me
+	dium Grid 2 Accent 1"/>\n<w:LsdException Locked="false" Priority="69" Name
+	="Medium Grid 3 Accent 1"/>\n<w:LsdException Locked="false" Priority="70" 
+	Name="Dark List Accent 1"/>\n<w:LsdException Locked="false" Priority="71" 
+	Name="Colorful Shading Accent 1"/>\n<w:LsdException Locked="false" Priorit
+	y="72" Name="Colorful List Accent 1"/>\n<w:LsdException Locked="false" Pri
+	ority="73" Name="Colorful Grid Accent 1"/>\n<w:LsdException Locked="false"
+	 Priority="60" Name="Light Shading Accent 2"/>\n<w:LsdException Locked="fa
+	lse" Priority="61" Name="Light List Accent 2"/>\n<w:LsdException Locked="f
+	alse" Priority="62" Name="Light Grid Accent 2"/>\n<w:LsdException Locked="
+	false" Priority="63" Name="Medium Shading 1 Accent 2"/>\n<w:LsdException L
+	ocked="false" Priority="64" Name="Medium Shading 2 Accent 2"/>\n<w:LsdExce
+	ption Locked="false" Priority="65" Name="Medium List 1 Accent 2"/>\n<w:Lsd
+	Exception Locked="false" Priority="66" Name="Medium List 2 Accent 2"/>\n<w
+	:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 2"/>
+	\n<w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 
+	2"/>\n<w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Acc
+	ent 2"/>\n<w:LsdException Locked="false" Priority="70" Name="Dark List Acc
+	ent 2"/>\n<w:LsdException Locked="false" Priority="71" Name="Colorful Shad
+	ing Accent 2"/>\n<w:LsdException Locked="false" Priority="72" Name="Colorf
+	ul List Accent 2"/>\n<w:LsdException Locked="false" Priority="73" Name="Co
+	lorful Grid Accent 2"/>\n<w:LsdException Locked="false" Priority="60" Name
+	="Light Shading Accent 3"/>\n<w:LsdException Locked="false" Priority="61" 
+	Name="Light List Accent 3"/>\n<w:LsdException Locked="false" Priority="62"
+	 Name="Light Grid Accent 3"/>\n<w:LsdException Locked="false" Priority="63
+	" Name="Medium Shading 1 Accent 3"/>\n<w:LsdException Locked="false" Prior
+	ity="64" Name="Medium Shading 2 Accent 3"/>\n<w:LsdException Locked="false
+	" Priority="65" Name="Medium List 1 Accent 3"/>\n<w:LsdException Locked="f
+	alse" Priority="66" Name="Medium List 2 Accent 3"/>\n<w:LsdException Locke
+	d="false" Priority="67" Name="Medium Grid 1 Accent 3"/>\n<w:LsdException L
+	ocked="false" Priority="68" Name="Medium Grid 2 Accent 3"/>\n<w:LsdExcepti
+	on Locked="false" Priority="69" Name="Medium Grid 3 Accent 3"/>\n<w:LsdExc
+	eption Locked="false" Priority="70" Name="Dark List Accent 3"/>\n<w:LsdExc
+	eption Locked="false" Priority="71" Name="Colorful Shading Accent 3"/>\n<w
+	:LsdException Locked="false" Priority="72" Name="Colorful List Accent 3"/>
+	\n<w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 
+	3"/>\n<w:LsdException Locked="false" Priority="60" Name="Light Shading Acc
+	ent 4"/>\n<w:LsdException Locked="false" Priority="61" Name="Light List Ac
+	cent 4"/>\n<w:LsdException Locked="false" Priority="62" Name="Light Grid A
+	ccent 4"/>\n<w:LsdException Locked="false" Priority="63" Name="Medium Shad
+	ing 1 Accent 4"/>\n<w:LsdException Locked="false" Priority="64" Name="Medi
+	um Shading 2 Accent 4"/>\n<w:LsdException Locked="false" Priority="65" Nam
+	e="Medium List 1 Accent 4"/>\n<w:LsdException Locked="false" Priority="66"
+	 Name="Medium List 2 Accent 4"/>\n<w:LsdException Locked="false" Priority=
+	"67" Name="Medium Grid 1 Accent 4"/>\n<w:LsdException Locked="false" Prior
+	ity="68" Name="Medium Grid 2 Accent 4"/>\n<w:LsdException Locked="false" P
+	riority="69" Name="Medium Grid 3 Accent 4"/>\n<w:LsdException Locked="fals
+	e" Priority="70" Name="Dark List Accent 4"/>\n<w:LsdException Locked="fals
+	e" Priority="71" Name="Colorful Shading Accent 4"/>\n<w:LsdException Locke
+	d="false" Priority="72" Name="Colorful List Accent 4"/>\n<w:LsdException L
+	ocked="false" Priority="73" Name="Colorful Grid Accent 4"/>\n<w:LsdExcepti
+	on Locked="false" Priority="60" Name="Light Shading Accent 5"/>\n<w:LsdExc
+	eption Locked="false" Priority="61" Name="Light List Accent 5"/>\n<w:LsdEx
+	ception Locked="false" Priority="62" Name="Light Grid Accent 5"/>\n<w:LsdE
+	xception Locked="false" Priority="63" Name="Medium Shading 1 Accent 5"/>\n
+	<w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent
+	 5"/>\n<w:LsdException Locked="false" Priority="65" Name="Medium List 1 Ac
+	cent 5"/>\n<w:LsdException Locked="false" Priority="66" Name="Medium List 
+	2 Accent 5"/>\n<w:LsdException Locked="false" Priority="67" Name="Medium G
+	rid 1 Accent 5"/>\n<w:LsdException Locked="false" Priority="68" Name="Medi
+	um Grid 2 Accent 5"/>\n<w:LsdException Locked="false" Priority="69" Name="
+	Medium Grid 3 Accent 5"/>\n<w:LsdException Locked="false" Priority="70" Na
+	me="Dark List Accent 5"/>\n<w:LsdException Locked="false" Priority="71" Na
+	me="Colorful Shading Accent 5"/>\n<w:LsdException Locked="false" Priority=
+	"72" Name="Colorful List Accent 5"/>\n<w:LsdException Locked="false" Prior
+	ity="73" Name="Colorful Grid Accent 5"/>\n<w:LsdException Locked="false" P
+	riority="60" Name="Light Shading Accent 6"/>\n<w:LsdException Locked="fals
+	e" Priority="61" Name="Light List Accent 6"/>\n<w:LsdException Locked="fal
+	se" Priority="62" Name="Light Grid Accent 6"/>\n<w:LsdException Locked="fa
+	lse" Priority="63" Name="Medium Shading 1 Accent 6"/>\n<w:LsdException Loc
+	ked="false" Priority="64" Name="Medium Shading 2 Accent 6"/>\n<w:LsdExcept
+	ion Locked="false" Priority="65" Name="Medium List 1 Accent 6"/>\n<w:LsdEx
+	ception Locked="false" Priority="66" Name="Medium List 2 Accent 6"/>\n<w:L
+	sdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 6"/>\n
+	<w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 6"
+	/>\n<w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accen
+	t 6"/>\n<w:LsdException Locked="false" Priority="70" Name="Dark List Accen
+	t 6"/>\n<w:LsdException Locked="false" Priority="71" Name="Colorful Shadin
+	g Accent 6"/>\n<w:LsdException Locked="false" Priority="72" Name="Colorful
+	 List Accent 6"/>\n<w:LsdException Locked="false" Priority="73" Name="Colo
+	rful Grid Accent 6"/>\n<w:LsdException Locked="false" Priority="19" QForma
+	t="true" Name="Subtle Emphasis"/>\n<w:LsdException Locked="false" Priority
+	="21" QFormat="true" Name="Intense Emphasis"/>\n<w:LsdException Locked="fa
+	lse" Priority="31" QFormat="true" Name="Subtle Reference"/>\n<w:LsdExcepti
+	on Locked="false" Priority="32" QFormat="true" Name="Intense Reference"/>\
+	n<w:LsdException Locked="false" Priority="33" QFormat="true" Name="Book Ti
+	tle"/>\n<w:LsdException Locked="false" Priority="37" SemiHidden="true" Unh
+	ideWhenUsed="true" Name="Bibliography"/>\n<w:LsdException Locked="false" P
+	riority="39" SemiHidden="true" UnhideWhenUsed="true" QFormat="true" Name="
+	TOC Heading"/>\n<w:LsdException Locked="false" Priority="41" Name="Plain T
+	able 1"/>\n<w:LsdException Locked="false" Priority="42" Name="Plain Table 
+	2"/>\n<w:LsdException Locked="false" Priority="43" Name="Plain Table 3"/>\
+	n<w:LsdException Locked="false" Priority="44" Name="Plain Table 4"/>\n<w:L
+	sdException Locked="false" Priority="45" Name="Plain Table 5"/>\n<w:LsdExc
+	eption Locked="false" Priority="40" Name="Grid Table Light"/>\n<w:LsdExcep
+	tion Locked="false" Priority="46" Name="Grid Table 1 Light"/>\n<w:LsdExcep
+	tion Locked="false" Priority="47" Name="Grid Table 2"/>\n<w:LsdException L
+	ocked="false" Priority="48" Name="Grid Table 3"/>\n<w:LsdException Locked=
+	"false" Priority="49" Name="Grid Table 4"/>\n<w:LsdException Locked="false
+	" Priority="50" Name="Grid Table 5 Dark"/>\n<w:LsdException Locked="false"
+	 Priority="51" Name="Grid Table 6 Colorful"/>\n<w:LsdException Locked="fal
+	se" Priority="52" Name="Grid Table 7 Colorful"/>\n<w:LsdException Locked="
+	false" Priority="46" Name="Grid Table 1 Light Accent 1"/>\n<w:LsdException
+	 Locked="false" Priority="47" Name="Grid Table 2 Accent 1"/>\n<w:LsdExcept
+	ion Locked="false" Priority="48" Name="Grid Table 3 Accent 1"/>\n<w:LsdExc
+	eption Locked="false" Priority="49" Name="Grid Table 4 Accent 1"/>\n<w:Lsd
+	Exception Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 1"/>
+	\n<w:LsdException Locked="false" Priority="51" Name="Grid Table 6 Colorful
+	 Accent 1"/>\n<w:LsdException Locked="false" Priority="52" Name="Grid Tabl
+	e 7 Colorful Accent 1"/>\n<w:LsdException Locked="false" Priority="46" Nam
+	e="Grid Table 1 Light Accent 2"/>\n<w:LsdException Locked="false" Priority
+	="47" Name="Grid Table 2 Accent 2"/>\n<w:LsdException Locked="false" Prior
+	ity="48" Name="Grid Table 3 Accent 2"/>\n<w:LsdException Locked="false" Pr
+	iority="49" Name="Grid Table 4 Accent 2"/>\n<w:LsdException Locked="false"
+	 Priority="50" Name="Grid Table 5 Dark Accent 2"/>\n<w:LsdException Locked
+	="false" Priority="51" Name="Grid Table 6 Colorful Accent 2"/>\n<w:LsdExce
+	ption Locked="false" Priority="52" Name="Grid Table 7 Colorful Accent 2"/>
+	\n<w:LsdException Locked="false" Priority="46" Name="Grid Table 1 Light Ac
+	cent 3"/>\n<w:LsdException Locked="false" Priority="47" Name="Grid Table 2
+	 Accent 3"/>\n<w:LsdException Locked="false" Priority="48" Name="Grid Tabl
+	e 3 Accent 3"/>\n<w:LsdException Locked="false" Priority="49" Name="Grid T
+	able 4 Accent 3"/>\n<w:LsdException Locked="false" Priority="50" Name="Gri
+	d Table 5 Dark Accent 3"/>\n<w:LsdException Locked="false" Priority="51" N
+	ame="Grid Table 6 Colorful Accent 3"/>\n<w:LsdException Locked="false" Pri
+	ority="52" Name="Grid Table 7 Colorful Accent 3"/>\n<w:LsdException Locked
+	="false" Priority="46" Name="Grid Table 1 Light Accent 4"/>\n<w:LsdExcepti
+	on Locked="false" Priority="47" Name="Grid Table 2 Accent 4"/>\n<w:LsdExce
+	ption Locked="false" Priority="48" Name="Grid Table 3 Accent 4"/>\n<w:LsdE
+	xception Locked="false" Priority="49" Name="Grid Table 4 Accent 4"/>\n<w:L
+	sdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 4"
+	/>\n<w:LsdException Locked="false" Priority="51" Name="Grid Table 6 Colorf
+	ul Accent 4"/>\n<w:LsdException Locked="false" Priority="52" Name="Grid Ta
+	ble 7 Colorful Accent 4"/>\n<w:LsdException Locked="false" Priority="46" N
+	ame="Grid Table 1 Light Accent 5"/>\n<w:LsdException Locked="false" Priori
+	ty="47" Name="Grid Table 2 Accent 5"/>\n<w:LsdException Locked="false" Pri
+	ority="48" Name="Grid Table 3 Accent 5"/>\n<w:LsdException Locked="false" 
+	Priority="49" Name="Grid Table 4 Accent 5"/>\n<w:LsdException Locked="fals
+	e" Priority="50" Name="Grid Table 5 Dark Accent 5"/>\n<w:LsdException Lock
+	ed="false" Priority="51" Name="Grid Table 6 Colorful Accent 5"/>\n<w:LsdEx
+	ception Locked="false" Priority="52" Name="Grid Table 7 Colorful Accent 5"
+	/>\n<w:LsdException Locked="false" Priority="46" Name="Grid Table 1 Light 
+	Accent 6"/>\n<w:LsdException Locked="false" Priority="47" Name="Grid Table
+	 2 Accent 6"/>\n<w:LsdException Locked="false" Priority="48" Name="Grid Ta
+	ble 3 Accent 6"/>\n<w:LsdException Locked="false" Priority="49" Name="Grid
+	 Table 4 Accent 6"/>\n<w:LsdException Locked="false" Priority="50" Name="G
+	rid Table 5 Dark Accent 6"/>\n<w:LsdException Locked="false" Priority="51"
+	 Name="Grid Table 6 Colorful Accent 6"/>\n<w:LsdException Locked="false" P
+	riority="52" Name="Grid Table 7 Colorful Accent 6"/>\n<w:LsdException Lock
+	ed="false" Priority="46" Name="List Table 1 Light"/>\n<w:LsdException Lock
+	ed="false" Priority="47" Name="List Table 2"/>\n<w:LsdException Locked="fa
+	lse" Priority="48" Name="List Table 3"/>\n<w:LsdException Locked="false" P
+	riority="49" Name="List Table 4"/>\n<w:LsdException Locked="false" Priorit
+	y="50" Name="List Table 5 Dark"/>\n<w:LsdException Locked="false" Priority
+	="51" Name="List Table 6 Colorful"/>\n<w:LsdException Locked="false" Prior
+	ity="52" Name="List Table 7 Colorful"/>\n<w:LsdException Locked="false" Pr
+	iority="46" Name="List Table 1 Light Accent 1"/>\n<w:LsdException Locked="
+	false" Priority="47" Name="List Table 2 Accent 1"/>\n<w:LsdException Locke
+	d="false" Priority="48" Name="List Table 3 Accent 1"/>\n<w:LsdException Lo
+	cked="false" Priority="49" Name="List Table 4 Accent 1"/>\n<w:LsdException
+	 Locked="false" Priority="50" Name="List Table 5 Dark Accent 1"/>\n<w:LsdE
+	xception Locked="false" Priority="51" Name="List Table 6 Colorful Accent 1
+	"/>\n<w:LsdException Locked="false" Priority="52" Name="List Table 7 Color
+	ful Accent 1"/>\n<w:LsdException Locked="false" Priority="46" Name="List T
+	able 1 Light Accent 2"/>\n<w:LsdException Locked="false" Priority="47" Nam
+	e="List Table 2 Accent 2"/>\n<w:LsdException Locked="false" Priority="48" 
+	Name="List Table 3 Accent 2"/>\n<w:LsdException Locked="false" Priority="4
+	9" Name="List Table 4 Accent 2"/>\n<w:LsdException Locked="false" Priority
+	="50" Name="List Table 5 Dark Accent 2"/>\n<w:LsdException Locked="false" 
+	Priority="51" Name="List Table 6 Colorful Accent 2"/>\n<w:LsdException Loc
+	ked="false" Priority="52" Name="List Table 7 Colorful Accent 2"/>\n<w:LsdE
+	xception Locked="false" Priority="46" Name="List Table 1 Light Accent 3"/>
+	\n<w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 3
+	"/>\n<w:LsdException Locked="false" Priority="48" Name="List Table 3 Accen
+	t 3"/>\n<w:LsdException Locked="false" Priority="49" Name="List Table 4 Ac
+	cent 3"/>\n<w:LsdException Locked="false" Priority="50" Name="List Table 5
+	 Dark Accent 3"/>\n<w:LsdException Locked="false" Priority="51" Name="List
+	 Table 6 Colorful Accent 3"/>\n<w:LsdException Locked="false" Priority="52
+	" Name="List Table 7 Colorful Accent 3"/>\n<w:LsdException Locked="false" 
+	Priority="46" Name="List Table 1 Light Accent 4"/>\n<w:LsdException Locked
+	="false" Priority="47" Name="List Table 2 Accent 4"/>\n<w:LsdException Loc
+	ked="false" Priority="48" Name="List Table 3 Accent 4"/>\n<w:LsdException 
+	Locked="false" Priority="49" Name="List Table 4 Accent 4"/>\n<w:LsdExcepti
+	on Locked="false" Priority="50" Name="List Table 5 Dark Accent 4"/>\n<w:Ls
+	dException Locked="false" Priority="51" Name="List Table 6 Colorful Accent
+	 4"/>\n<w:LsdException Locked="false" Priority="52" Name="List Table 7 Col
+	orful Accent 4"/>\n<w:LsdException Locked="false" Priority="46" Name="List
+	 Table 1 Light Accent 5"/>\n<w:LsdException Locked="false" Priority="47" N
+	ame="List Table 2 Accent 5"/>\n<w:LsdException Locked="false" Priority="48
+	" Name="List Table 3 Accent 5"/>\n<w:LsdException Locked="false" Priority=
+	"49" Name="List Table 4 Accent 5"/>\n<w:LsdException Locked="false" Priori
+	ty="50" Name="List Table 5 Dark Accent 5"/>\n<w:LsdException Locked="false
+	" Priority="51" Name="List Table 6 Colorful Accent 5"/>\n<w:LsdException L
+	ocked="false" Priority="52" Name="List Table 7 Colorful Accent 5"/>\n<w:Ls
+	dException Locked="false" Priority="46" Name="List Table 1 Light Accent 6"
+	/>\n<w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent
+	 6"/>\n<w:LsdException Locked="false" Priority="48" Name="List Table 3 Acc
+	ent 6"/>\n<w:LsdException Locked="false" Priority="49" Name="List Table 4 
+	Accent 6"/>\n<w:LsdException Locked="false" Priority="50" Name="List Table
+	 5 Dark Accent 6"/>\n<w:LsdException Locked="false" Priority="51" Name="Li
+	st Table 6 Colorful Accent 6"/>\n<w:LsdException Locked="false" Priority="
+	52" Name="List Table 7 Colorful Accent 6"/>\n<w:LsdException Locked="false
+	" SemiHidden="true" UnhideWhenUsed="true" Name="Mention"/>\n<w:LsdExceptio
+	n Locked="false" SemiHidden="true" UnhideWhenUsed="true" Name="Smart Hyper
+	link"/>\n<w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="
+	true" Name="Hashtag"/>\n<w:LsdException Locked="false" SemiHidden="true" U
+	nhideWhenUsed="true" Name="Unresolved Mention"/>\n<w:LsdException Locked="
+	false" SemiHidden="true" UnhideWhenUsed="true" Name="Smart Link"/>\n</w:La
+	tentStyles>\n</xml><![endif]--><style><!--\n/* Font Definitions */\n@font-
+	face\n	{font-family:"Cambria Math"\;\n	panose-1:2 4 5 3 5 4 6 3 2 4\;\n	ms
+	o-font-charset:0\;\n	mso-generic-font-family:roman\;\n	mso-font-pitch:vari
+	able\;\n	mso-font-signature:-536869121 1107305727 33554432 0 415 0\;}\n@fo
+	nt-face\n	{font-family:Aptos\;\n	mso-font-charset:0\;\n	mso-generic-font-f
+	amily:swiss\;\n	mso-font-pitch:variable\;\n	mso-font-signature:536871559 3
+	 0 0 415 0\;}\n@font-face\n	{font-family:"Segoe UI"\;\n	panose-1:2 11 5 2 
+	4 2 4 2 2 3\;\n	mso-font-charset:0\;\n	mso-generic-font-family:swiss\;\n	m
+	so-font-pitch:variable\;\n	mso-font-signature:-469750017 -1073683329 9 0 5
+	11 0\;}\n/* Style Definitions */\np.MsoNormal\, li.MsoNormal\, div.MsoNorm
+	al\n	{mso-style-unhide:no\;\n	mso-style-qformat:yes\;\n	mso-style-parent:"
+	"\;\n	margin:0cm\;\n	mso-pagination:widow-orphan\;\n	font-size:12.0pt\;\n	
+	font-family:"Aptos"\,sans-serif\;\n	mso-fareast-font-family:Aptos\;\n	mso-
+	bidi-font-family:Aptos\;}\na:link\, span.MsoHyperlink\n	{mso-style-noshow:
+	yes\;\n	mso-style-priority:99\;\n	color:blue\;\n	text-decoration:underline
+	\;\n	text-underline:single\;}\na:visited\, span.MsoHyperlinkFollowed\n	{ms
+	o-style-noshow:yes\;\n	mso-style-priority:99\;\n	color:purple\;\n	text-dec
+	oration:underline\;\n	text-underline:single\;}\np.msonormal0\, li.msonorma
+	l0\, div.msonormal0\n	{mso-style-name:msonormal\;\n	mso-style-unhide:no\;\
+	n	mso-margin-top-alt:auto\;\n	margin-right:0cm\;\n	mso-margin-bottom-alt:a
+	uto\;\n	margin-left:0cm\;\n	mso-pagination:widow-orphan\;\n	font-size:12.0
+	pt\;\n	font-family:"Aptos"\,sans-serif\;\n	mso-fareast-font-family:Aptos\;
+	\n	mso-bidi-font-family:Aptos\;}\np.xmsonormal\, li.xmsonormal\, div.xmson
+	ormal\n	{mso-style-name:x_msonormal\;\n	mso-style-unhide:no\;\n	mso-margin
+	-top-alt:auto\;\n	margin-right:0cm\;\n	mso-margin-bottom-alt:auto\;\n	marg
+	in-left:0cm\;\n	mso-pagination:widow-orphan\;\n	font-size:12.0pt\;\n	font-
+	family:"Aptos"\,sans-serif\;\n	mso-fareast-font-family:Aptos\;\n	mso-bidi-
+	font-family:Aptos\;}\nspan.xme-email-text\n	{mso-style-name:x_me-email-tex
+	t\;\n	mso-style-unhide:no\;}\nspan.xme-email-text-secondary\n	{mso-style-n
+	ame:x_me-email-text-secondary\;\n	mso-style-unhide:no\;}\nspan.EmailStyle2
+	1\n	{mso-style-type:personal-compose\;\n	mso-style-noshow:yes\;\n	mso-styl
+	e-unhide:no\;\n	font-weight:bold\;\n	text-decoration:underline\;\n	text-un
+	derline:single\;}\nspan.GramE\n	{mso-style-name:""\;\n	mso-gram-e:yes\;}\n
+	.MsoChpDefault\n	{mso-style-type:export-only\;\n	mso-default-props:yes\;\n
+		mso-ascii-font-family:Aptos\;\n	mso-fareast-font-family:Aptos\;\n	mso-han
+	si-font-family:Aptos\;\n	mso-bidi-font-family:"Times New Roman"\;\n	mso-fa
+	reast-language:EN-US\;}\n@page WordSection1\n	{size:612.0pt 792.0pt\;\n	ma
+	rgin:70.85pt 70.85pt 70.85pt 70.85pt\;\n	mso-header-margin:36.0pt\;\n	mso-
+	footer-margin:36.0pt\;\n	mso-paper-source:0\;}\ndiv.WordSection1\n	{page:W
+	ordSection1\;}\n/* List Definitions */\n@list l0\n	{mso-list-id:602955161\
+	;\n	mso-list-template-ids:604166968\;}\n@list l0:level1\n	{mso-level-numbe
+	r-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:36.0pt\;\
+	n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-ansi-font
+	-size:10.0pt\;\n	font-family:Symbol\;}\n@list l0:level2\n	{mso-level-numbe
+	r-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:72.0pt\;\
+	n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-ansi-font
+	-size:10.0pt\;\n	font-family:Symbol\;}\n@list l0:level3\n	{mso-level-numbe
+	r-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:108.0pt\;
+	\n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-ansi-fon
+	t-size:10.0pt\;\n	font-family:Symbol\;}\n@list l0:level4\n	{mso-level-numb
+	er-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:144.0pt\
+	;\n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-ansi-fo
+	nt-size:10.0pt\;\n	font-family:Symbol\;}\n@list l0:level5\n	{mso-level-num
+	ber-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:180.0pt
+	\;\n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-ansi-f
+	ont-size:10.0pt\;\n	font-family:Symbol\;}\n@list l0:level6\n	{mso-level-nu
+	mber-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:216.0p
+	t\;\n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-ansi-
+	font-size:10.0pt\;\n	font-family:Symbol\;}\n@list l0:level7\n	{mso-level-n
+	umber-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:252.0
+	pt\;\n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-ansi
+	-font-size:10.0pt\;\n	font-family:Symbol\;}\n@list l0:level8\n	{mso-level-
+	number-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:288.
+	0pt\;\n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-ans
+	i-font-size:10.0pt\;\n	font-family:Symbol\;}\n@list l0:level9\n	{mso-level
+	-number-format:bullet\;\n	mso-level-text:\\F0B7\;\n	mso-level-tab-stop:324
+	.0pt\;\n	mso-level-number-position:left\;\n	text-indent:-18.0pt\;\n	mso-an
+	si-font-size:10.0pt\;\n	font-family:Symbol\;}\nol\n	{margin-bottom:0cm\;}\
+	nul\n	{margin-bottom:0cm\;}\n--></style><!--[if gte mso 10]><style>/* Styl
+	e Definitions */\ntable.MsoNormalTable\n	{mso-style-name:"Tableau Normal"\
+	;\n	mso-tstyle-rowband-size:0\;\n	mso-tstyle-colband-size:0\;\n	mso-style-
+	noshow:yes\;\n	mso-style-priority:99\;\n	mso-style-parent:""\;\n	mso-paddi
+	ng-alt:0cm 5.4pt 0cm 5.4pt\;\n	mso-para-margin:0cm\;\n	mso-pagination:wido
+	w-orphan\;\n	font-size:12.0pt\;\n	font-family:"Aptos"\,sans-serif\;\n	mso-
+	ascii-font-family:Aptos\;\n	mso-hansi-font-family:Aptos\;\n	mso-font-kerni
+	ng:1.0pt\;\n	mso-ligatures:standardcontextual\;\n	mso-fareast-language:EN-
+	US\;}\n</style><![endif]--><!--[if gte mso 9]><xml>\n<o:shapedefaults v:ex
+	t="edit" spidmax="1026" />\n</xml><![endif]--><!--[if gte mso 9]><xml>\n<o
+	:shapelayout v:ext="edit">\n<o:idmap v:ext="edit" data="1" />\n</o:shapela
+	yout></xml><![endif]--></head><body lang=FR link=blue vlink=purple style='
+	tab-interval:35.4pt\;word-wrap:break-word'><div class=WordSection1><div><d
+	iv><div><p class=xmsonormal><b><u>Destinataires</u>&nbsp\;: Collège Reche
+	rche\, Développement &amp\; Formation</b><o:p></o:p></p><p class=xmsonorm
+	al>Bonjour à tous\,<o:p></o:p></p><p class=xmsonormal>Il y a peu\, vous a
+	vez exprimé votre souhait de faire partie du collège de la FdEF «&nbsp\
+	;<b>Recherche\, Développement &amp\; Formation</b>&nbsp\;»\, en tant que
+	 collège principal ou secondaire.<o:p></o:p></p><p class=xmsonormal>A la 
+	suite du doodle que nous avons partagé\, deux créneaux sont ressortis\, 
+	chacun avec des participants différents. Afin de permettre au plus grand 
+	nombre de prendre part aux échanges\, nous avons décidé de planifier de
+	ux réunions. Cela nous permettra de structurer au mieux ce collège et de
+	 définir ensemble ses objectifs\, ses missions et son mode de fonctionnem
+	ent\, en prenant en compte vos attentes.<o:p></o:p></p><p class=xmsonormal
+	>Vous recevrez donc deux invitations distinctes :<o:p></o:p></p><ul type=d
+	isc><li class=xmsonormal style='mso-list:l0 level1 lfo1\;tab-stops:list 36
+	.0pt'><span class=GramE><b>le</b></span><b> 9 mars de 14h à 15h30</b>\,<o
+	:p></o:p></li><li class=xmsonormal style='mso-list:l0 level1 lfo1\;tab-sto
+	ps:list 36.0pt'><span class=GramE><b>le</b></span><b> 11 mars de 10h30 à 
+	12h</b>.<o:p></o:p></li></ul><p class=xmsonormal><o:p>&nbsp\;</o:p></p><p 
+	class=xmsonormal>Nous restons à votre disposition si besoin.<o:p></o:p></
+	p><p class=xmsonormal>Bien cordialement\,<br>Chloé Couturet<o:p></o:p></p
+	><p class=xmsonormal>&nbsp\;<o:p></o:p></p><div><div><div style='margin-bo
+	ttom:18.0pt\;overflow:hidden'><p class=xmsonormal><span style='font-family
+	:"Segoe UI"\,sans-serif\;color:#242424'>__________________________________
+	______________________________________________</span><o:p></o:p></p></div>
+	<div style='margin-bottom:9.0pt'><p class=xmsonormal><span class=xme-email
+	-text><b><span style='font-size:15.0pt\;font-family:"Segoe UI"\,sans-serif
+	\;color:#242424'>Réunion Microsoft Teams</span></b></span><span style='fo
+	nt-family:"Segoe UI"\,sans-serif\;color:#242424'> </span><o:p></o:p></p></
+	div><div style='margin-bottom:4.5pt'><p class=xmsonormal><span class=xme-e
+	mail-text><b><span style='font-size:15.0pt\;font-family:"Segoe UI"\,sans-s
+	erif\;color:#242424'>Rejoindre&nbsp\;: </span></b></span><span style='font
+	-family:"Segoe UI"\,sans-serif\;color:#242424'><a href="https://teams.micr
+	osoft.com/meet/35474184020470?p=fI8gQswA434eN9CXkA" target="_blank" title=
+	"Meeting join"><span style='font-size:15.0pt\;color:#5B5FC7'>https://teams
+	.microsoft.com/meet/35474184020470?p=fI8gQswA434eN9CXkA</span></a> </span>
+	<o:p></o:p></p></div><div style='margin-bottom:4.5pt'><p class=xmsonormal>
+	<span class=xme-email-text-secondary><span style='font-size:10.5pt\;font-f
+	amily:"Segoe UI"\,sans-serif\;color:#616161'>Numéro de réunion : </span>
+	</span><span class=xme-email-text><span style='font-size:10.5pt\;font-fami
+	ly:"Segoe UI"\,sans-serif\;color:#242424'>354 741 840 204 70</span></span>
+	<span style='font-family:"Segoe UI"\,sans-serif\;color:#242424'> </span><o
+	:p></o:p></p></div><div style='margin-bottom:24.0pt'><p class=xmsonormal><
+	span class=xme-email-text-secondary><span style='font-size:10.5pt\;font-fa
+	mily:"Segoe UI"\,sans-serif\;color:#616161'>Code secret&nbsp\;: </span></s
+	pan><span class=xme-email-text><span style='font-size:10.5pt\;font-family:
+	"Segoe UI"\,sans-serif\;color:#242424'>CG6MK3a6</span></span><span style='
+	font-family:"Segoe UI"\,sans-serif\;color:#242424'> </span><o:p></o:p></p>
+	</div><div style='margin-bottom:9.0pt'><div class=MsoNormal align=center s
+	tyle='text-align:center'><span style='font-family:"Segoe UI"\,sans-serif\;
+	color:#242424'><hr size=1 width="100%" align=center></span></div></div><di
+	v style='margin-bottom:18.0pt'><p class=xmsonormal><span style='font-famil
+	y:"Segoe UI"\,sans-serif\;color:#242424'><a href="https://aka.ms/JoinTeams
+	Meeting?omkt=fr-FR" target="_blank"><span style='font-size:10.5pt\;color:#
+	5B5FC7'>Besoin d'aide ?</span></a> </span><span style='font-family:"Segoe 
+	UI"\,sans-serif\;color:#616161'>|</span><span style='font-family:"Segoe UI
+	"\,sans-serif\;color:#242424'> <a href="https://teams.microsoft.com/l/meet
+	up-join/19%3ameeting_YzAyNTg3NDctNzY3Mi00OWMyLWE4NzQtMWFhNmJiYTMxNzJi%40th
+	read.v2/0?context=%7b%22Tid%22%3a%2225c070e0-d99a-422b-977a-95332ed230fe%2
+	2%2c%22Oid%22%3a%223901053d-b8fa-448d-8f00-ed2c376109c0%22%7d" target="_bl
+	ank"><span style='font-size:10.5pt\;color:#5B5FC7'>Référence système</s
+	pan></a> </span><o:p></o:p></p></div><div><div style='margin-bottom:4.5pt'
+	><p class=xmsonormal><span class=xme-email-text><b><span style='font-famil
+	y:"Segoe UI"\,sans-serif\;color:#242424'>Participer par téléphone</span>
+	</b></span><span style='font-family:"Segoe UI"\,sans-serif\;color:#242424'
+	> </span><o:p></o:p></p></div><div style='margin-bottom:4.5pt'><p class=xm
+	sonormal><span style='font-family:"Segoe UI"\,sans-serif\;color:#242424'><
+	a href="tel:+33178955992\,\,435439662" target="_blank"><span style='font-s
+	ize:10.5pt\;color:#5B5FC7'>+33 1 78 95 59 <span class=GramE>92\,\,</span>4
+	35439662#</span></a> </span><span class=xme-email-text><span style='font-s
+	ize:10.5pt\;font-family:"Segoe UI"\,sans-serif\;color:#616161'>France\, Al
+	l locations</span></span><span style='font-family:"Segoe UI"\,sans-serif\;
+	color:#242424'> </span><o:p></o:p></p></div><div style='margin-bottom:4.5p
+	t'><p class=xmsonormal><span style='font-family:"Segoe UI"\,sans-serif\;co
+	lor:#242424'><a href="https://dialin.teams.microsoft.com/802ad6e6-38c1-46a
+	6-8621-d282f60f5d73?id=435439662" target="_blank"><span style='font-size:1
+	0.5pt\;color:#5B5FC7'>Trouver un numéro local</span></a> </span><o:p></o:
+	p></p></div></div><div style='margin-bottom:18.0pt'><p class=xmsonormal><s
+	pan class=xme-email-text-secondary><span style='font-size:10.5pt\;font-fam
+	ily:"Segoe UI"\,sans-serif\;color:#616161'>Numéro de conférence téléph
+	onique&nbsp\;: </span></span><span class=xme-email-text><span style='font-
+	size:10.5pt\;font-family:"Segoe UI"\,sans-serif\;color:#242424'>435 439 66
+	2#</span></span><span style='font-family:"Segoe UI"\,sans-serif\;color:#24
+	2424'> </span><o:p></o:p></p></div><div><p class=xmsonormal><span class=xm
+	e-email-text-secondary><span style='font-size:10.5pt\;font-family:"Segoe U
+	I"\,sans-serif\;color:#616161'>Pour les organisateurs&nbsp\;: </span></spa
+	n><span style='font-family:"Segoe UI"\,sans-serif\;color:#242424'><a href=
+	"https://teams.microsoft.com/meetingOptions/?organizerId=3901053d-b8fa-448
+	d-8f00-ed2c376109c0&amp\;tenantId=25c070e0-d99a-422b-977a-95332ed230fe&amp
+	\;threadId=19_meeting_YzAyNTg3NDctNzY3Mi00OWMyLWE4NzQtMWFhNmJiYTMxNzJi@thr
+	ead.v2&amp\;messageId=0&amp\;language=fr-FR" target="_blank"><span style='
+	font-size:10.5pt\;color:#5B5FC7'>Options de réunion</span></a> </span><sp
+	an style='font-family:"Segoe UI"\,sans-serif\;color:#616161'>|</span><span
+	 style='font-family:"Segoe UI"\,sans-serif\;color:#242424'> <a href="https
+	://dialin.teams.microsoft.com/usp/pstnconferencing" target="_blank"><span 
+	style='font-size:10.5pt\;color:#5B5FC7'>Réinitialiser le code PIN d'appel
+	</span></a> </span><o:p></o:p></p></div><div style='margin-bottom:18.0pt\;
+	overflow:hidden'><p class=xmsonormal><span style='font-family:"Segoe UI"\,
+	sans-serif\;color:#242424'>_______________________________________________
+	_________________________________</span><o:p></o:p></p></div></div></div><
+	p class=xmsonormal>&nbsp\;<o:p></o:p></p></div></div></div></div></body></
+	html>
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+X-MICROSOFT-CDO-IMPORTANCE:1
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
